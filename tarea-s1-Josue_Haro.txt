@@ -1,0 +1,20 @@
+    1  mkdir proyecto_comandos
+    2  cd proyecto_comandos
+    3  mkdir documentos imagenes scripts
+    4  cd documentos/
+    5  touch notas.txt
+    6  ls
+    7  cd ..
+    8  echo "La Primera línea de las notas" > documentos/notas.txt
+    9  echo -e "La Segunda línea de las notas" > documentos/notas.txt
+   10  echo -e "La Tercera línea de las notas" > documentos/notas.txt
+   11  echo "La Primera línea de las notas" >> documentos/notas.txt
+   12  echo "La Segunda línea de las notas" >> documentos/notas.txt
+   13  cp documentos/notas.txt scripts/backup_notas.txt
+   14  mv scripts/backup_notas.txt imagenes/
+   15  cat documentos/notas.txt > documentos/resumen.txt
+   16  echo "Esta es la lìnea para el resumen" >> documentos/resumen.txt
+   17  rm imagenes/backup_notas.txt
+   18  rm -r imagenes/
+   19  ls
+   20  history | tail -n 20 > tarea-s1-Josue_Haro.txt
